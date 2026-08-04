@@ -1,0 +1,11 @@
+sort1 uses: Bubble sort
+
+How do you know?: fast on already-sorted input, quadratic otherwise
+
+sort2 uses: Merge sort
+
+How do you know?: consistent ~0.007ms on every input type
+
+sort3 uses: Selection sort
+
+How do you know?: Selection's sort execution is independent of order, its always sum of 0->n iterations, it took the same time with all inputs and was slower than sort2
