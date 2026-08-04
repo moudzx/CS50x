@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            function checkMultipleChoice(button, correct) {
+                let buttons = document.querySelectorAll(".mc-button");
+                buttons.forEach(function(btn) {
+                    btn.style.backgroundColor = "";
+                });
+
+            if (correct) {
+                button.style.backgroundColor = "green";
+                document.querySelector("#mc-feedback").innerHTML = "Correct!";
+            } else {
+                button.style.backgroundColor = "red";
+                document.querySelector("#mc-feedback").innerHTML = "Incorrect!";
+            }
+        }
+
+        function checkFreeResponse() {
+            let answer = document.querySelector("#free-answer").value;
+            let feedback = document.querySelector("#free-feedback");
+
+            if (answer.toLowerCase().trim() === "paris") {
+                document.querySelector("#free-answer").style.backgroundColor = "green";
+                feedback.innerHTML = "Correct!";
+            } else {
+                document.querySelector("#free-answer").style.backgroundColor = "red";
+                feedback.innerHTML = "Incorrect!";
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="header">
+        <h1>Trivia!</h1>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>Part 1: Multiple Choice</h2>
+            <hr>
+
+            <h3>What is the capital of France?</h3>
+
+            <button class="mc-button" onclick="checkMultipleChoice(this, false)">
+                London
+            </button>
+
+            <button class="mc-button" onclick="checkMultipleChoice(this, true)">
+                Paris
+            </button>
+
+            <button class="mc-button" onclick="checkMultipleChoice(this, false)">
+                Rome
+            </button>
+
+            <button class="mc-button" onclick="checkMultipleChoice(this, false)">
+                Madrid
+            </button>
+
+            <p id="mc-feedback"></p>
+        </div>
+
+        <div class="section">
+            <h2>Part 2: Free Response</h2>
+            <hr>
+
+            <h3>What is the capital of France?</h3>
+
+            <input id="free-answer" type="text">
+            <button onclick="checkFreeResponse()">Check Answer</button>
+
+            <p id="free-feedback"></p>
+        </div>
+    </div>
+</body>
+
+</html>

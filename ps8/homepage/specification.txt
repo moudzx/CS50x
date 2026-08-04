@@ -1,0 +1,28 @@
+HTML tags used:
+
+nav - navigation menu
+main - main content of each page
+section - separates sections of the homepage
+h1 - main headings
+h2 - secondary headings
+h3 - smaller headings
+p - paragraphs
+a - links
+ul - skills list
+li - items in the skills list
+
+CSS properties used:
+
+font-family
+background-color
+color
+padding
+margin
+font-size
+text-align
+
+JavaScript:
+JavaScript is used to make buttons interactive by displaying messages when they are clicked.
+
+Bootstrap:
+Bootstrap is used for the navigation bar, buttons, container layout, and card component.

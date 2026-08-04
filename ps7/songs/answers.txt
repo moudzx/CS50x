@@ -1,0 +1,2 @@
+1. the listener's audio aura can give an idea of the user's overall musical mood and preferences.
+2. the average is not always accurate because songs' values (high or low) can be very different and could affect the average, not showing the variety of music the listener actually enjoys. A better way is the calculate the average separately for each genre and then combine them into one score.
